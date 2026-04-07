@@ -1,0 +1,12 @@
+body {
+    background: black;
+    color: #00ff00;
+    font-family: monospace;
+    margin: 0;
+}
+
+.terminal {
+    padding: 20px;
+    font-size: 16px;
+    white-space: pre-line;
+}
